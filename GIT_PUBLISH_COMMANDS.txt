@@ -1,0 +1,112 @@
+================================================================================
+CAMPUSFIX AI CASE STUDY — SCREENSHOT CAPTURE CHECKLIST & GIT PUBLISH GUIDE
+Live Demo URL: https://campus-fix-woad.vercel.app
+================================================================================
+
+--------------------------------------------------------------------------------
+PART 1: PRE-CAPTURE SECURITY VERIFICATION
+--------------------------------------------------------------------------------
+Before capturing or committing, ensure ZERO private secrets exist inside
+`campusfix-ai-case-study/`:
+  - NO `.env`, `.env.local`, `.env.production`, or Supabase service keys
+  - NO private Gemini API keys, session secrets, or student/faculty PII emails
+  - Capture screenshots with dummy/safe institutional sample data where needed
+
+--------------------------------------------------------------------------------
+PART 2: EXACT SCREENSHOT & WALKTHROUGH CAPTURE CHECKLIST (8-10 SHOTS)
+--------------------------------------------------------------------------------
+Save these exact filenames into `campusfix-ai-case-study/screenshots/` (01..08
+match the README.md 2-column gallery links directly; 09..10 are optional extras):
+
+[01] screenshots/01-hero-landing-desktop.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/` (after the 1.8s IntroAnimation finishes revealing the Hero)
+     - Focus: MAMCET crest, Crimson/Navy CTAs, Department Workflow & Campus card
+
+[02] screenshots/02-auth-sso-portal.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/login`
+     - Focus: MAMCET @mamcet.com SSO card, Google Workspace button, Sign In / Signup tabs
+
+[03] screenshots/03-report-wizard-ai-autofill.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/report` (Step 4: Description & Evidence + Step 5 AI Triage Review)
+     - Focus: Top-mounted photo dropzone showing AI-populated title, description & severity
+
+[04] screenshots/04-reporter-dashboard.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/dashboard`
+     - Focus: 4 KPI summary cards, Awaiting Confirmation banner with Verify & Close / Reopen buttons
+
+[05] screenshots/05-admin-command-ga-scheduler.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/admin` (View: Ticket Operations)
+     - Focus: Operational KPIs, Genetic Algorithm Dispatch Optimizer metrics & sequence table
+
+[06] screenshots/06-campus-registry-incharge.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/admin` (View: Campus Rooms & In-Charge Registry)
+     - Focus: Floor & Room Directory, Room Assets Manager, or Maintenance Teams & Routing Rules
+
+[07] screenshots/07-ticket-evidence-timeline.png
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/tickets/[id]`
+     - Focus: Dual-Status governance callout, side-by-side Before/After evidence & Status Audit Trail
+
+[08] screenshots/08-mobile-responsive-360px.png
+     - Viewport: 360 x 800 (Mobile)
+     - Route: `/admin` or `/dashboard` mobile view
+     - Focus: Single-column KPI stack, mobile card queue, zero horizontal overflow
+
+[09] screenshots/09-track-lookup-desktop.png (Optional Bonus)
+     - Viewport: 1440 x 900 (Desktop)
+     - Route: `/track`
+     - Focus: Live ticket search bar and progress bar cards
+
+[10] screenshots/10-mobile-drawer-375px.png (Optional Bonus)
+     - Viewport: 375 x 812 (Mobile)
+     - Route: `/` with slide-out navigation drawer open
+     - Focus: Mobile header & full-height dark navy navigation drawer
+
+[GIF] assets/demo.gif
+     - Recommended: 15-25s 1280x720 MP4-to-GIF walkthrough showing:
+       `/report` photo upload -> AI auto-fill -> `/admin` GA optimize + proof upload
+       -> `/dashboard` reporter "Verify & Close (CONFIRMED)"
+
+--------------------------------------------------------------------------------
+PART 3: PUBLISH `campusfix-ai-case-study` AS A STANDALONE PUBLIC GITHUB REPO
+--------------------------------------------------------------------------------
+Step A: Create an empty public GitHub repository named `campusfix-ai-case-study`
+        on https://github.com/new (do NOT initialize with README or .gitignore).
+
+Step B: Verify only safe public portfolio files exist, then initialize & push:
+
+--- Windows PowerShell ---
+cd Y:\CampusFix\campusfix-ai-case-study
+Get-ChildItem -Recurse -File | Select-Object FullName
+git init
+git branch -M main
+git add .
+git status
+git commit -m "docs(portfolio): add CampusFix AI animated architecture case study"
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/campusfix-ai-case-study.git
+git push -u origin main
+
+--- macOS / Linux Bash ---
+cd /path/to/CampusFix/campusfix-ai-case-study
+find . -maxdepth 3 -not -path '*/.*'
+git init
+git branch -M main
+git add .
+git status
+git commit -m "docs(portfolio): add CampusFix AI animated architecture case study"
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/campusfix-ai-case-study.git
+git push -u origin main
+
+--------------------------------------------------------------------------------
+VERIFY ON GITHUB AFTER PUSHING:
+  1. Open your repository homepage on GitHub (desktop & mobile)
+  2. Confirm the top/bottom capsule-render wave banners and typing SVG animate cleanly
+  3. Confirm `assets/architecture.svg` animates dashed pipelines and glowing beacons
+  4. Verify all `./screenshots/*.png` tiles and `./assets/demo.gif` render properly
+================================================================================

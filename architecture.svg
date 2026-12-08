@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="100%" height="100%" role="img" aria-label="CampusFix AI 4-Layer System Architecture Diagram">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050C1B" />
+      <stop offset="55%" stop-color="#0B1B3D" />
+      <stop offset="100%" stop-color="#071228" />
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11244D" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#091633" stop-opacity="0.98" />
+    </linearGradient>
+
+    <linearGradient id="accentCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6192E" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+
+    <linearGradient id="pipeBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+
+    <linearGradient id="pipeEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <linearGradient id="pipeCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.1" fill="#38BDF8" opacity="0.14" />
+    </pattern>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .title { font: 800 18px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #FFFFFF; letter-spacing: 0.4px; }
+      .subtitle { font: 500 11.5px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .col-tag { font: 800 10px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 1.2px; }
+      .card-title { font: 700 13px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .card-sub { font: 500 10.5px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .chip-text { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #E2E8F0; }
+      .pipe-label { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #CBD5E1; }
+
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+
+      @keyframes dashFlowReverse {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 36; }
+      }
+
+      @keyframes pulseBeacon {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.28); }
+      }
+
+      @keyframes cardBreath {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 0.9; }
+      }
+
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: dashFlow 1.15s linear infinite;
+      }
+
+      .flow-line-rev {
+        stroke-dasharray: 8 6;
+        animation: dashFlowReverse 1.35s linear infinite;
+      }
+
+      .dot-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseBeacon 2s ease-in-out infinite;
+      }
+
+      .border-glow {
+        animation: cardBreath 3.6s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1120" height="560" rx="18" fill="url(#bgGrad)" />
+  <rect width="1120" height="560" rx="18" fill="url(#dotGrid)" />
+  <rect x="1.5" y="1.5" width="1117" height="557" rx="17" fill="none" stroke="#1E3A8A" stroke-opacity="0.55" stroke-width="1.5" />
+
+  <!-- Top Header Strip -->
+  <rect x="24" y="20" width="1072" height="54" rx="12" fill="#071228" fill-opacity="0.92" stroke="#1E3A8A" stroke-opacity="0.65" />
+  <rect x="24" y="20" width="6" height="54" rx="3" fill="url(#accentCrimson)" />
+  <text x="44" y="44" class="title">CAMPUSFIX AI — END-TO-END SYSTEM &amp; VERIFICATION PIPELINE</text>
+  <text x="44" y="62" class="subtitle">Next.js 16 App Router • TypeScript • Gemini Vision • Genetic Algorithm Dispatch • Supabase SSR &amp; RLS</text>
+
+  <g transform="translate(915, 34)">
+    <rect width="160" height="26" rx="13" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.65" />
+    <circle cx="16" cy="13" r="4.5" fill="#10B981" class="dot-pulse" filter="url(#glowSoft)" />
+    <text x="29" y="17" class="chip-text" fill="#A7F3D0">LIVE 60FPS FLOW</text>
+  </g>
+
+  <!-- Column Headers -->
+  <text x="40" y="102" class="col-tag" fill="#38BDF8">01 • CLIENT PORTALS</text>
+  <text x="315" y="102" class="col-tag" fill="#F43F5E">02 • API &amp; AI ENGINE</text>
+  <text x="595" y="102" class="col-tag" fill="#FBBF24">03 • AUTH &amp; GOVERNANCE</text>
+  <text x="875" y="102" class="col-tag" fill="#34D399">04 • DATA &amp; STORAGE</text>
+
+  <!-- Animated Pipelines (Behind Cards) -->
+  <!-- Frontend -> Backend -->
+  <path d="M 248 168 C 282 168, 282 168, 312 168" fill="none" stroke="url(#pipeBlue)" stroke-width="2.4" class="flow-line" filter="url(#glowSoft)" />
+  <path d="M 248 278 C 280 278, 280 278, 312 278" fill="none" stroke="url(#pipeCrimson)" stroke-width="2.4" class="flow-line" filter="url(#glowSoft)" />
+  <path d="M 248 392 C 280 392, 280 392, 312 392" fill="none" stroke="url(#pipeBlue)" stroke-width="2.2" class="flow-line" />
+
+  <!-- Backend -> Auth & Governance -->
+  <path d="M 528 168 C 562 168, 562 168, 592 168" fill="none" stroke="url(#pipeCrimson)" stroke-width="2.4" class="flow-line" filter="url(#glowSoft)" />
+  <path d="M 528 278 C 562 278, 562 278, 592 278" fill="none" stroke="url(#pipeBlue)" stroke-width="2.4" class="flow-line" />
+  <path d="M 528 392 C 562 392, 562 392, 592 392" fill="none" stroke="url(#pipeCrimson)" stroke-width="2.4" class="flow-line" filter="url(#glowSoft)" />
+
+  <!-- Auth & Governance -> Database & Storage -->
+  <path d="M 808 168 C 842 168, 842 168, 872 168" fill="none" stroke="url(#pipeEmerald)" stroke-width="2.4" class="flow-line" filter="url(#glowSoft)" />
+  <path d="M 808 278 C 842 278, 842 278, 872 278" fill="none" stroke="url(#pipeEmerald)" stroke-width="2.4" class="flow-line" />
+  <path d="M 808 392 C 842 392, 842 392, 872 392" fill="none" stroke="url(#pipeBlue)" stroke-width="2.4" class="flow-line" filter="url(#glowSoft)" />
+
+  <!-- Return Sync Feedback Loop (Database -> Frontend) -->
+  <path d="M 980 452 L 980 488 C 980 500, 972 504, 956 504 L 154 504 C 138 504, 132 500, 132 486 L 132 452" fill="none" stroke="url(#pipeEmerald)" stroke-width="2" class="flow-line-rev" opacity="0.88" />
+  <rect x="405" y="491" width="310" height="24" rx="12" fill="#071228" stroke="#10B981" stroke-opacity="0.65" />
+  <text x="560" y="507" text-anchor="middle" class="pipe-label" fill="#6EE7B7">OPTIMISTIC UI + VISIBILITYCHANGE SILENT SYNC</text>
+
+  <!-- COLUMN 1: FRONTEND PORTALS -->
+  <g transform="translate(32, 118)">
+    <!-- Card 1A -->
+    <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="1.2" class="border-glow" />
+    <circle cx="198" cy="18" r="4" fill="#38BDF8" class="dot-pulse" />
+    <text x="14" y="25" class="card-title">Reporter Portal &amp; Wizard</text>
+    <text x="14" y="43" class="card-sub">/report • /dashboard • /track</text>
+    <rect x="14" y="56" width="88" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.4" />
+    <text x="58" y="71" text-anchor="middle" class="chip-text">6-Step Wizard</text>
+    <rect x="108" y="56" width="94" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.4" />
+    <text x="155" y="71" text-anchor="middle" class="chip-text">Skeleton UX</text>
+
+    <!-- Card 1B -->
+    <g transform="translate(0, 112)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#A6192E" stroke-width="1.3" class="border-glow" />
+      <circle cx="198" cy="18" r="4" fill="#F43F5E" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Admin Operations Portal</text>
+      <text x="14" y="43" class="card-sub">/admin • Queue + Registry View</text>
+      <rect x="14" y="56" width="92" height="22" rx="6" fill="#3B0D18" stroke="#F43F5E" stroke-opacity="0.45" />
+      <text x="60" y="71" text-anchor="middle" class="chip-text">GA Scheduler</text>
+      <rect x="112" y="56" width="90" height="22" rx="6" fill="#3B0D18" stroke="#F43F5E" stroke-opacity="0.45" />
+      <text x="157" y="71" text-anchor="middle" class="chip-text">Room Registry</text>
+    </g>
+
+    <!-- Card 1C -->
+    <g transform="translate(0, 224)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="1.1" />
+      <circle cx="198" cy="18" r="4" fill="#10B981" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Ticket Detail &amp; Evidence</text>
+      <text x="14" y="43" class="card-sub">/tickets/[id] • Mobile 360px+</text>
+      <rect x="14" y="56" width="92" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.35" />
+      <text x="60" y="71" text-anchor="middle" class="chip-text">Lightbox Proof</text>
+      <rect x="112" y="56" width="90" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.35" />
+      <text x="157" y="71" text-anchor="middle" class="chip-text">30d Archive UI</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 2: API & AI LAYER -->
+  <g transform="translate(312, 118)">
+    <!-- Card 2A -->
+    <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#F43F5E" stroke-width="1.2" class="border-glow" />
+    <circle cx="198" cy="18" r="4" fill="#F43F5E" class="dot-pulse" />
+    <text x="14" y="25" class="card-title">Gemini Vision Auto-Fill API</text>
+    <text x="14" y="43" class="card-sub">/api/ai/analyze-photo</text>
+    <rect x="14" y="56" width="94" height="22" rx="6" fill="#3B0D18" stroke="#F43F5E" stroke-opacity="0.45" />
+    <text x="61" y="71" text-anchor="middle" class="chip-text">gemini-2.5-flash</text>
+    <rect x="114" y="56" width="88" height="22" rx="6" fill="#3B0D18" stroke="#F43F5E" stroke-opacity="0.45" />
+    <text x="158" y="71" text-anchor="middle" class="chip-text">Smart Fallback</text>
+
+    <!-- Card 2B -->
+    <g transform="translate(0, 112)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="1.2" />
+      <circle cx="198" cy="18" r="4" fill="#38BDF8" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">GA Batch Dispatch Engine</text>
+      <text x="14" y="43" class="card-sub">/api/admin/optimize-schedule</text>
+      <rect x="14" y="56" width="92" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.4" />
+      <text x="60" y="71" text-anchor="middle" class="chip-text">60 Generations</text>
+      <rect x="112" y="56" width="90" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.4" />
+      <text x="157" y="71" text-anchor="middle" class="chip-text">SLA &amp; Floor Hops</text>
+    </g>
+
+    <!-- Card 2C -->
+    <g transform="translate(0, 224)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#818CF8" stroke-width="1.2" />
+      <circle cx="198" cy="18" r="4" fill="#818CF8" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Registry &amp; Ticket APIs</text>
+      <text x="14" y="43" class="card-sub">/api/tickets • /api/admin/registry</text>
+      <rect x="14" y="56" width="94" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.45" />
+      <text x="61" y="71" text-anchor="middle" class="chip-text">Live /reference</text>
+      <rect x="114" y="56" width="88" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.45" />
+      <text x="158" y="71" text-anchor="middle" class="chip-text">Magic-Byte Up</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 3: AUTH & GOVERNANCE -->
+  <g transform="translate(592, 118)">
+    <!-- Card 3A -->
+    <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#FBBF24" stroke-width="1.2" class="border-glow" />
+    <circle cx="198" cy="18" r="4" fill="#FBBF24" class="dot-pulse" />
+    <text x="14" y="25" class="card-title">@mamcet.com SSO &amp; RBAC</text>
+    <text x="14" y="43" class="card-sub">proxy.ts + Supabase Auth + HMAC</text>
+    <rect x="14" y="56" width="94" height="22" rx="6" fill="#422006" stroke="#FBBF24" stroke-opacity="0.45" />
+    <text x="61" y="71" text-anchor="middle" class="chip-text">2-Portal Guard</text>
+    <rect x="114" y="56" width="88" height="22" rx="6" fill="#422006" stroke="#FBBF24" stroke-opacity="0.45" />
+    <text x="158" y="71" text-anchor="middle" class="chip-text">Single IT Admin</text>
+
+    <!-- Card 3B -->
+    <g transform="translate(0, 112)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#F59E0B" stroke-width="1.2" />
+      <circle cx="198" cy="18" r="4" fill="#F59E0B" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Workflow State Machine</text>
+      <text x="14" y="43" class="card-sub">SUBMITTED -&gt; IN_PROGRESS -&gt; PROOF</text>
+      <rect x="14" y="56" width="96" height="22" rx="6" fill="#422006" stroke="#F59E0B" stroke-opacity="0.45" />
+      <text x="62" y="71" text-anchor="middle" class="chip-text">Before/After</text>
+      <rect x="116" y="56" width="86" height="22" rx="6" fill="#422006" stroke="#F59E0B" stroke-opacity="0.45" />
+      <text x="159" y="71" text-anchor="middle" class="chip-text">Audit History</text>
+    </g>
+
+    <!-- Card 3C -->
+    <g transform="translate(0, 224)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#10B981" stroke-width="1.3" class="border-glow" />
+      <circle cx="198" cy="18" r="4" fill="#10B981" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Reporter Sign-Off Gate</text>
+      <text x="14" y="43" class="card-sub">/api/tickets/confirm</text>
+      <rect x="14" y="56" width="94" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.5" />
+      <text x="61" y="71" text-anchor="middle" class="chip-text">CONFIRMED Only</text>
+      <rect x="114" y="56" width="88" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.5" />
+      <text x="158" y="71" text-anchor="middle" class="chip-text">Zero Admin Close</text>
+    </g>
+  </g>
+
+  <!-- COLUMN 4: DATABASE & STORAGE -->
+  <g transform="translate(872, 118)">
+    <!-- Card 4A -->
+    <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#10B981" stroke-width="1.2" class="border-glow" />
+    <circle cx="198" cy="18" r="4" fill="#10B981" class="dot-pulse" />
+    <text x="14" y="25" class="card-title">Supabase PostgreSQL</text>
+    <text x="14" y="43" class="card-sub">20 Tables + Row-Level Security</text>
+    <rect x="14" y="56" width="90" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45" />
+    <text x="59" y="71" text-anchor="middle" class="chip-text">Promise.all</text>
+    <rect x="110" y="56" width="92" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45" />
+    <text x="156" y="71" text-anchor="middle" class="chip-text">RPC Transitions</text>
+
+    <!-- Card 4B -->
+    <g transform="translate(0, 112)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#34D399" stroke-width="1.2" />
+      <circle cx="198" cy="18" r="4" fill="#34D399" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Campus Hierarchy &amp; Rules</text>
+      <text x="14" y="43" class="card-sub">floors • locations • assets • teams</text>
+      <rect x="14" y="56" width="90" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-opacity="0.45" />
+      <text x="59" y="71" text-anchor="middle" class="chip-text">Soft Deactivate</text>
+      <rect x="110" y="56" width="92" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-opacity="0.45" />
+      <text x="156" y="71" text-anchor="middle" class="chip-text">Routing Rules</text>
+    </g>
+
+    <!-- Card 4C -->
+    <g transform="translate(0, 224)">
+      <rect width="216" height="96" rx="12" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="1.2" />
+      <circle cx="198" cy="18" r="4" fill="#38BDF8" class="dot-pulse" />
+      <text x="14" y="25" class="card-title">Private Evidence Storage</text>
+      <text x="14" y="43" class="card-sub">ticket-attachments Bucket</text>
+      <rect x="14" y="56" width="92" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.45" />
+      <text x="60" y="71" text-anchor="middle" class="chip-text">Signed URLs</text>
+      <rect x="112" y="56" width="90" height="22" rx="6" fill="#0F274F" stroke="#38BDF8" stroke-opacity="0.45" />
+      <text x="157" y="71" text-anchor="middle" class="chip-text">30-Day Purge</text>
+    </g>
+  </g>
+</svg>
